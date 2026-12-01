@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="BlankFX icon">
+  <rect width="512" height="512" fill="#030B29"/>
+  <g transform="translate(71.68,163.84) scale(7.6800)" fill="none">
+  <path d="M3 3 L11 12 L3 21" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="12" r="7" stroke="#3B82F6" stroke-width="3"/>
+  <path d="M45 3 L37 12 L45 21" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

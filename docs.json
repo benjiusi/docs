@@ -67,6 +67,12 @@
               "listing-requirements",
               "broker-mm-onboarding"
             ]
+          },
+          {
+            "group": "Brand",
+            "pages": [
+              "brand-kit"
+            ]
           }
         ]
       },

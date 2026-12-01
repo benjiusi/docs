@@ -39,6 +39,7 @@
 - Compliance & KYC: /compliance
 - Stablecoin listing requirements: /listing-requirements
 - Broker & market-maker onboarding: /broker-mm-onboarding
+- Brand kit (logos, colours, usage rules): /brand-kit
 - API overview: /api-reference/overview
 - API authentication: /api-reference/authentication
 - API errors, idempotency & rate limits: /api-reference/errors
